@@ -1,0 +1,11 @@
+Go to website [nvm download]
+
+#. Download nvm
+
+[Then see the node.js version which one you wanna install]
+
+#. Open cmd 
+nvm install version
+nvm ls
+nvm use version
+node -v

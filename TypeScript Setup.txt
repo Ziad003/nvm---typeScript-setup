@@ -1,0 +1,10 @@
+[go to typescript official website -> Try TypeScript Now -> On your Conputer-> Globally Installing TypeScript -> Here you will find]
+npm install -g typescript
+[run this in the terminal/cmd]
+then run,
+tsc -v [to check version]{tsc is a compiler used to convert typescript to js}
+tsc filename [to change as js file]
+tsc --init [to get config file]
+
+After change any config run,
+tsc [to change in file automatically]
